@@ -28,6 +28,7 @@
 | [1158-market-analysis-i](https://github.com/anouba-lab/Leetcode/tree/master/1158-market-analysis-i) |
 | [1174-immediate-food-delivery-ii](https://github.com/anouba-lab/Leetcode/tree/master/1174-immediate-food-delivery-ii) |
 | [1321-restaurant-growth](https://github.com/anouba-lab/Leetcode/tree/master/1321-restaurant-growth) |
+| [1341-movie-rating](https://github.com/anouba-lab/Leetcode/tree/master/1341-movie-rating) |
 | [1484-group-sold-products-by-the-date](https://github.com/anouba-lab/Leetcode/tree/master/1484-group-sold-products-by-the-date) |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/anouba-lab/Leetcode/tree/master/1741-find-total-time-spent-by-each-employee) |
 | [1795-rearrange-products-table](https://github.com/anouba-lab/Leetcode/tree/master/1795-rearrange-products-table) |
